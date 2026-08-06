@@ -1,1 +1,62 @@
-<p align="right"> <img src="https://komarev.com/ghpvc/?username=azizbekrakhimjonov&label=Profile%20views&color=0e75b6&style=flat" alt="matchanow" /> </p> <img align="left" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="30%" style="display:inline;"> <img align="right" src="https://user-images.githubusercontent.com/65187002/144930161-2f783401-8d27-4fdf-a2f7-cc0ba32f1f1f.gif" width="30%" style="display:inline;"> <br> <h1 align="center">Hi 👋, I'm Mukhammad Matchanov </h1> <h3 align="center">Developer from Uzbekistan</h3> <p align="center"> <img src="https://c.tenor.com/NOYF3f82b_gAAAAC/programmer.gif"> </p> - 🔭 I’m currently working on **Python and C Development** - 👯 I’m looking to collaborate on **Python** - 💬 Ask me about **Python, Django, Dart, Flutter, Cpp, Arduino, Java, Android** - 📫 How to reach me **matchanovm22@gmail.com** <p align="center"> <a href="https://github.com/matchanow"> <img width="49%" src="https://github-readme-stats.vercel.app/api?username=matchanow&show_icons=true&locale=en&theme=tokyonight" alt="matchanow" /></a> <a href="https://github.com/matchanow"> <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matchanow&theme=dark&hide=html,css,cmake&layout=compact&langs_count=5&bg_color=101010&hide_title=true"></a> </p> <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=matchanow" alt="matchanow" /></a> </p> <h3 align="left">Connect with me:</h3> <p align="left"> <a href="https://fb.com/matchanow" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="matchanow" height="30" width="40" /></a> <a href="https://instagram.com/matchanow" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="matchanow" height="30" width="40" /></a> </p> <h3 align="left">Languages and Tools:</h3> <p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> </a> </p> <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=matchanow&" alt="matchanow" /></p>
+<div align="center">
+
+# Mukhammad Matchanov
+
+**Backend & Embedded Developer** · Uzbekistan
+
+Python/Django va Node.js'da veb-ilovalar, ESP32'da IoT qurilmalar quraman.<br>
+I build web applications with Python/Django and Node.js, and IoT devices on ESP32.
+
+<a href="mailto:matchanovm22@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://instagram.com/matchanow"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://fb.com/matchanow"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<!-- Telegram va LinkedIn qo'shish uchun quyidagi 2 qatordan <!-- --> ni olib tashlang va havolani o'zingiznikiga almashtiring:
+<a href="https://t.me/FOYDALANUVCHI_NOMI"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+<a href="https://linkedin.com/in/FOYDALANUVCHI_NOMI"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+-->
+
+<img src="https://komarev.com/ghpvc/?username=matchanow&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+
+</div>
+
+---
+
+## Hozirgi ish / Currently
+
+- 🔭 **ESP32 aqilli qulf** — RFID va Telegram bot orqali eshik boshqaruvi
+- 🌱 O'rganyapman: REST API dizayni, PostgreSQL optimizatsiyasi
+- 💬 Savol bering: **Python, Django, Flask, C/C++, ESP32, Arduino**
+- 📫 Bog'lanish: **matchanovm22@gmail.com**
+
+---
+
+## Loyihalar / Projects
+
+| Loyiha | Tavsif | Stack |
+|---|---|---|
+| **[aqilli-qulf-esp32](https://github.com/matchanow/aqilli-qulf-esp32)** | RFID karta (RC522) va Telegram bot orqali boshqariladigan aqlli eshik qulfi. L298N drayveri bilan motor nazorati. | `C++` `ESP32` `Arduino` |
+| **[ai-academy-quiz](https://github.com/matchanow/ai-academy-quiz)** | AI Academy uchun o'quvchi tanlash test platformasi. Express server, fayl yuklash va natijalarni saqlash. | `Node.js` `Express` `JavaScript` |
+| **[VMX](https://github.com/matchanow/VMX)** | C++ da yozilgan konsol dasturi. | `C++` |
+
+---
+
+## Texnologiyalar / Tech Stack
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=python,django,flask,qt,c,cpp,arduino,js,nodejs,express,html,css,postgres,mysql,mongodb,sqlite,firebase,git,github,linux,postman,vscode&perline=11)](https://skillicons.dev)
+
+</div>
+
+---
+
+## GitHub statistikasi / Stats
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=matchanow&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img width="48%" src="https://streak-stats.demolab.com/?user=matchanow&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=matchanow&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+
+</div>
